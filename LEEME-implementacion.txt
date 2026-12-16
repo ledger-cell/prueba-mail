@@ -1,0 +1,42 @@
+DYNAMICORE SALES STUDIO — Correo para Financiera Aurora
+Generado: 16/12/2026, 2:41:32 p.m.
+Plantilla: Prospección comercial
+Asunto: ¿Y si en 2027 lanzan su propia tarjeta de crédito? 💳
+Preheader: Originación, operación y administración de tarjetas, todo bajo su propia marca.
+
+PESOS MEDIDOS (archivos de este .zip)
+- email.html: 9.9 KB
+- GIF animados en conjunto: 250 KB
+- Descarga en escritorio (sin GIF móvil ni respaldos de Outlook): 345 KB
+- Total de imágenes del paquete: 365 KB
+Nota: algunos clientes descargan también las imágenes ocultas (GIF móvil). La compatibilidad debe validarse con pruebas reales.
+
+CONTENIDO
+- email.html — correo en tablas, CSS en línea, 600 px, sin JavaScript.
+- email.txt — versión de texto plano.
+- images/ — GIF animados (reproducen una vez, ~5 s, y terminan en una composición estática), respaldos PNG para Outlook, logotipo, íconos y mockups.
+
+IMPLEMENTACIÓN EN UNA PLATAFORMA DE EMAIL MARKETING (HubSpot, Mailchimp, Brevo, Salesforce MC, etc.)
+1. Sube la carpeta images/ al administrador de archivos de la plataforma o a tu CDN.
+2. Copia la URL base de esa carpeta en el campo «URL base de imágenes» del estudio y vuelve a exportar
+   (o reemplaza "images/" por esa URL en email.html).
+3. Crea una plantilla de tipo «HTML personalizado / código» y pega email.html completo.
+4. Si exportaste con etiquetas, mapea {{nombre}}, {{empresa}} y {{unsubscribe_url}} a los campos de la plataforma
+   (HubSpot: {{ contact.firstname }}, Mailchimp: *|FNAME|*, *|UNSUB|*, etc.).
+5. Configura el asunto y el preheader de arriba.
+6. Envía pruebas a Gmail (web y app), Outlook (escritorio y web), Apple Mail/iOS y Yahoo antes del envío real.
+
+ENVÍO DESDE GMAIL (1 a 1)
+Gmail no permite pegar HTML con imágenes locales. Opciones:
+- Usa una extensión de plantillas HTML (p. ej. Mailtrack, GMass o similares) con las imágenes alojadas en una URL pública; o
+- Abre email.html en Chrome (con imágenes alojadas en URL pública), selecciona todo, copia y pega en el redactor de Gmail.
+  Este método conserva diseño básico; los media queries y el modo oscuro pueden perderse.
+
+MODO OSCURO
+- Apple Mail / iOS: aplica la paleta oscura mediante prefers-color-scheme.
+- Outlook.com: selectores [data-ogsc]/[data-ogsb].
+- Gmail apps: aplican su propia inversión; el hero tiene fondo oscuro propio para mantenerse estable.
+
+OUTLOOK DE ESCRITORIO
+- Muestra el primer cuadro de los GIF; aquí se sustituyen por PNG estáticos con comentarios condicionales.
+- El botón usa VML (bulletproof).
